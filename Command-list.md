@@ -2,6 +2,8 @@
 
 `/np`: Gets pp for a current map.
 
+`!help`: Sends a link to this page
+
 `!ping`: Pings the bot.
 
 `!pp 0000000`: Gets pp for a beatmap id.
