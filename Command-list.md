@@ -6,12 +6,16 @@
 
 `!ping`: Pings the bot.
 
-`!pp 0000000`: Gets pp for a beatmap id.
+`!pp [beatmap id (default: 0000000)]`: Gets pp for a beatmap id.
 
 `!rank 800pp` or `!rank 250k`: Gets rank for amount of pp, or pp for what rank you would be.
 
 `!recent [username  (default: yourself)] [optional: mode]`: Gets a recent play.
 
-`!top [amount (only one is supported right now)] [username  (default: yourself)] [mode (default: standard)]`: Gets top plays.
+`!top [username [amount (only one is supported right now)] (default: yourself)] [mode (default: standard)]`: Gets top plays.
 
 `!user [username  (default: yourself)] [mode (default: standard)]`: Gets a user.
+
+`!bugreport [bug (bug report in detail)]`: Submits a bug report, make sure to use quotes
+
+`!github`: Sends a link to the github page
