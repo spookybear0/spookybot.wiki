@@ -8,7 +8,7 @@
 
 `!pp [beatmap id (default: 0000000)]`: Gets pp for a beatmap id.
 
-`!rank 800pp` or `!rank 250k`: Gets rank for amount of pp, or pp for what rank you would be.
+`!rank 800pp [optional "pp"/"rank": (default: auto-detected)]` or `!rank 250k [optional "pp"/"rank": (default: auto-detected)]`: Gets rank for amount of pp, or pp for what rank you would be.
 
 `!recent [username  (default: yourself)] [optional: mode]`: Gets a recent play.
 
