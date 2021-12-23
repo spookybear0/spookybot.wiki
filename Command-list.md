@@ -21,6 +21,6 @@ Multi Commands
 | Command  | Info |
 | ------------- | ------------- |
 |`!help`|Sends a link to this page|
-|`!(add, add_map) [beatmap id or link]`|Adds a map to the queue|
+|`!(add, add_map, a) [beatmap id or link]`|Adds a map to the queue|
 |`!queue`|See how many more maps will have to be played before yours|
 |`!info`|Info about bot and current lobby|
