@@ -6,16 +6,14 @@ Main Commands
 | Command  | Info |
 | ------------- | ------------- |
 |`!(recent, last, rs, replay) [username  (default: yourself)] [optional: mode]`|Gets a recent play.|
-|`!(user, u, osu) [username  (default: yourself)] [mode (default: standard)]`|Gets info about a user|
-|`!top [username [amount] (default: yourself)] [mode (default: standard)]`|Gets top plays.|
+|`!(user, u, osu, standard, taiko, ctb, mania) [username  (default: yourself)] [mode (default: standard)]`|Gets info about a user|
 |`!rank [800pp or 250k] [optional "pp"/"rank": (default: auto-detected)]`|Converts between pp and rank.
-|`!(suggest, sg) [suggestion in detail]`|Submits a suggestion|
-|`!(bugreport, br) [bug in detail]`|Submits a bug report|
-|`!pp [beatmap id (default: 0000000)]`|Gets pp from beatmap id.|
 |`!(github, gh)`|Sends a link to the github page|
 |`!help`|Sends a link to this page|
 |`!ping`|Pings the bot.|
-|`/np`|Gets pp for a map.|
+|`!watch [username (default: yourself)]`|Starts messaging you a users recent plays after submission
+|`!unwatch [username (default: yourself)]`|Stops messaging you a users recent plays after submission
+|`/np`|Gets information and pp about a map.|
 
 Multi Commands
 | Command  | Info |
